@@ -7,8 +7,6 @@
 * [Custom indicators](https://github.com/flashbook/flashbot/wiki/Custom-indicators)
 * [Custom ordering logic](https://github.com/flashbook/flashbot/wiki/Custom-ordering-logic)
 * [Deploy a live bot](https://github.com/flashbook/flashbot/wiki/Deploy-a-live-bot)
-## Examples
-### Ingest market data
 
 ### Start a Flashbot trading server
 In another shell, we'll run the jar with the `server` command and point it at the directory we're ingesting to.
