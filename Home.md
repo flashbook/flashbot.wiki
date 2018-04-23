@@ -1,4 +1,3 @@
-# Flashbot Wiki
 ## Tutorials
 * [Backtest a sample strategy](https://github.com/flashbook/flashbot/wiki/Backtest-a-sample-strategy)
 * [Analyze bot performance](https://github.com/flashbook/flashbot/wiki/Analyze-bot-performance)
