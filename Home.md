@@ -8,13 +8,6 @@
 * [Custom ordering logic](https://github.com/flashbook/flashbot/wiki/Custom-ordering-logic)
 * [Deploy a live bot](https://github.com/flashbook/flashbot/wiki/Deploy-a-live-bot)
 
-### Start a Flashbot trading server
-In another shell, we'll run the jar with the `server` command and point it at the directory we're ingesting to.
-```bash
-# Starts a Flashbot server on the default port (9020)
-$ java -jar flashbot.jar server --dataDir=/my/data/dir
-```
-
 The server processes market data as it's being ingested and provides all kinds of interesting data and aggregations via a GraphQL endpoint.
 
 Visit `http://localhost:9020/graphiql` in a browser to interactively explore and query the Flashbot GraphQL API.
