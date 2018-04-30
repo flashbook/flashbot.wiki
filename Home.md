@@ -1,5 +1,5 @@
 ## Tutorials
-* [1. Server setup](https://github.com/flashbook/flashbot/wiki/Backtest-a-sample-strategy)
+* [1. Server setup](https://github.com/flashbook/flashbot/wiki/Server-setup)
 * [2. Backtest a sample strategy](https://github.com/flashbook/flashbot/wiki/Backtest-a-sample-strategy)
 * [3. Analyze bot performance](https://github.com/flashbook/flashbot/wiki/Analyze-bot-performance)
 * [4. Optimize bot parameters](https://github.com/flashbook/flashbot/wiki/Optimize-bot-parameters)
