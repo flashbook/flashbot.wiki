@@ -1,11 +1,11 @@
 ## Tutorials
-* [Backtest a sample strategy](https://github.com/flashbook/flashbot/wiki/Backtest-a-sample-strategy)
-* [Analyze bot performance](https://github.com/flashbook/flashbot/wiki/Analyze-bot-performance)
-* [Optimize bot parameters](https://github.com/flashbook/flashbot/wiki/Optimize-bot-parameters)
-* [Custom data sources](https://github.com/flashbook/flashbot/wiki/Custom-data-sources)
-* [Custom indicators](https://github.com/flashbook/flashbot/wiki/Custom-indicators)
-* [Custom ordering logic](https://github.com/flashbook/flashbot/wiki/Custom-ordering-logic)
-* [Deploy a live bot](https://github.com/flashbook/flashbot/wiki/Deploy-a-live-bot)
+* [1. Server setup](https://github.com/flashbook/flashbot/wiki/Backtest-a-sample-strategy)
+* [2. Backtest a sample strategy](https://github.com/flashbook/flashbot/wiki/Backtest-a-sample-strategy)
+* [3. Analyze bot performance](https://github.com/flashbook/flashbot/wiki/Analyze-bot-performance)
+* [4. Optimize bot parameters](https://github.com/flashbook/flashbot/wiki/Optimize-bot-parameters)
+* [5. Custom data sources](https://github.com/flashbook/flashbot/wiki/Custom-data-sources)
+* [6. Custom ordering logic](https://github.com/flashbook/flashbot/wiki/Custom-ordering-logic)
+* [7. Deploy a live bot](https://github.com/flashbook/flashbot/wiki/Deploy-a-live-bot)
 
 The server processes market data as it's being ingested and provides all kinds of interesting data and aggregations via a GraphQL endpoint.
 
