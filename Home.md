@@ -3,9 +3,9 @@
 * [2. Backtest a sample strategy](https://github.com/flashbook/flashbot/wiki/2.-Backtest-a-sample-strategy)
 * [3. Analyze bot performance](https://github.com/flashbook/flashbot/wiki/3.-Analyze-bot-performance)
 * [4. Optimize bot parameters](https://github.com/flashbook/flashbot/wiki/4.-Optimize-bot-parameters)
-* [5. Custom data sources](https://github.com/flashbook/flashbot/wiki/5.-Custom-data-sources)
-* [6. Custom ordering logic](https://github.com/flashbook/flashbot/wiki/6.-Custom-ordering-logic)
-* [7. Deploy a live bot](https://github.com/flashbook/flashbot/wiki/7.-Deploy-a-live-bot)
+* [5. Deploy a live bot](https://github.com/flashbook/flashbot/wiki/5.-Deploy-a-live-bot)
+* [6. Custom data sources](https://github.com/flashbook/flashbot/wiki/6.-Custom-data-sources)
+* [7. Custom ordering logic](https://github.com/flashbook/flashbot/wiki/7.-Custom-ordering-logic)
 
 The server processes market data as it's being ingested and provides all kinds of interesting data and aggregations via a GraphQL endpoint.
 
