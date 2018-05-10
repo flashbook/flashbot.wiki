@@ -1,4 +1,4 @@
-## Tutorials
+## Getting started
 * [1. Server setup](https://github.com/flashbook/flashbot/wiki/1.-Server-setup)
 * [2. Backtest a sample strategy](https://github.com/flashbook/flashbot/wiki/2.-Backtest-a-sample-strategy)
 * [3. Analyze bot performance](https://github.com/flashbook/flashbot/wiki/3.-Analyze-bot-performance)
